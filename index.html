@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISQS France – Développement d'applications et de logiciels</title><meta name="claude:search" content="Site vitrine de la société ISQS France, éditeur d'applications mobiles et de logiciels. Accueil avec vidéo plein écran, présentation des produits, méthode, contact, mentions légales, confidentialité et support.">
+<meta name="description" content="ISQS France SAS conçoit et développe des applications mobiles, des logiciels et des services web. Éditeur de Sawn et OhMyBook. Cachan, France.">
+<meta property="og:title" content="ISQS France – Développement d'applications et de logiciels">
+<meta property="og:description" content="Nous concevons, développons et éditons nos propres applications et logiciels.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--bg2:#f4f7fb;--card:#ffffff;--line:#e3e9f1;--txt:#0f1a2b;--mut:#5b6b82;--acc:#0aa564;--acc2:#2f7de1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-weight:800;letter-spacing:.5px;font-size:20px}
+.logo span{color:var(--acc)}
+nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--mut)}
+nav ul a:hover{color:var(--txt)}
+.btn{display:inline-block;padding:13px 26px;border-radius:10px;font-weight:600;font-size:15px;transition:.2s}
+.btn.p{background:var(--acc);color:#fff}.btn.p:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(10,165,100,.28)}
+.btn.s{border:1px solid var(--line);color:var(--txt)}.btn.s:hover{border-color:var(--acc)}
+.tag{display:inline-block;border:1px solid var(--line);background:var(--bg2);color:var(--acc);padding:6px 14px;border-radius:99px;font-size:13px;font-weight:600;margin-bottom:26px}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.08;font-weight:800;max-width:860px;letter-spacing:-1.5px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+section{padding:96px 0}
+section.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.8px;line-height:1.15;margin-bottom:16px}
+.lead{color:var(--mut);font-size:18px;max-width:680px;margin-bottom:48px}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:32px;transition:.25s}
+.card:hover{border-color:var(--acc);transform:translateY(-4px);box-shadow:0 14px 40px rgba(15,26,43,.08)}
+.ico{width:48px;height:48px;border-radius:12px;background:rgba(10,165,100,.10);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px}
+.card h3{font-size:21px;margin-bottom:10px}
+.card p{color:var(--mut);font-size:16px}
+.prod{display:flex;flex-direction:column;justify-content:space-between;min-height:290px}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:4px 10px;border-radius:6px;margin-bottom:16px;background:rgba(47,125,225,.10);color:var(--acc2)}
+.badge.g{background:rgba(10,165,100,.10);color:var(--acc)}
+.plat{margin-top:20px;font-size:14px;color:var(--mut)}
+/* Vitrine animée au centre */
+.show{padding:110px 0;text-align:center;background:#fff}
+.stage{position:relative;max-width:980px;margin:48px auto 0;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(600px 340px at 50% 40%,rgba(61,220,151,.16),transparent),#060a10;box-shadow:0 30px 90px rgba(15,26,43,.25)}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.fallback i{position:absolute;border:1px solid rgba(61,220,151,.5);border-radius:28%;animation:spin 14s linear infinite}
+.fallback i:nth-child(1){width:180px;height:180px}
+.fallback i:nth-child(2){width:300px;height:300px;animation-duration:20s;animation-direction:reverse;border-color:rgba(74,163,255,.45)}
+.fallback i:nth-child(3){width:430px;height:430px;animation-duration:28s}
+.fallback b{font-size:34px;letter-spacing:6px;color:#fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+.steps{counter-reset:s}
+.step{position:relative;padding-left:70px;margin-bottom:34px}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;border:1px solid var(--acc);color:var(--acc);display:flex;align-items:center;justify-content:center;font-weight:700}
+.step h3{font-size:20px;margin-bottom:6px}.step p{color:var(--mut)}
+.tech{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.tech span{border:1px solid var(--line);background:var(--card);padding:9px 18px;border-radius:99px;font-size:14px;color:var(--mut)}
+.contact{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.contact .box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:34px}
+.contact h3{margin-bottom:14px}
+.contact p{color:var(--mut);margin-bottom:6px}
+.contact a.m{color:var(--acc);font-weight:600;font-size:18px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.hero{position:relative;min-height:100vh;padding:0;display:flex;align-items:flex-end;background:#05080d;color:#fff;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,13,.55) 0%,rgba(5,8,13,.05) 35%,rgba(5,8,13,.85) 100%)}
+.hc{position:relative;padding-bottom:70px}
+.ch{font-size:13px;letter-spacing:3px;color:#cfe9dc;margin-bottom:18px;display:flex;align-items:center;gap:14px}
+.ch .line{width:34px;height:1px;background:var(--acc)}
+.hero h1{color:#fff;font-size:clamp(32px,5vw,58px);max-width:760px}
+.hero h1 em{background:linear-gradient(90deg,#5dffb4,#7bbcff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#d3dbe6;font-size:19px;max-width:560px;margin:20px 0 30px}
+.hero .btn.s{border-color:rgba(255,255,255,.4);color:#fff}
+nav{background:transparent;border-bottom:1px solid rgba(255,255,255,.12)}
+nav .logo,nav ul{color:#fff}nav ul{color:#cdd6e3}
+nav.sc{background:rgba(255,255,255,.92);border-bottom:1px solid var(--line)}
+nav.sc .logo{color:var(--txt)}nav.sc ul{color:var(--mut)}
+
+body{font-family:Outfit,Inter,"Segoe UI",system-ui,Arial,sans-serif}
+nav .wrap{height:70px}
+nav .logo{font-size:14px;letter-spacing:5px;font-weight:600}
+nav ul li{cursor:pointer;font-size:11px;letter-spacing:3px;text-transform:uppercase;padding:6px 0;border-bottom:1px solid transparent;opacity:.65}
+nav ul li.on{opacity:1;border-bottom-color:#e0533a;color:#fff}
+nav.sc ul li.on{color:var(--txt)}
+#bar{position:absolute;left:0;top:0;height:2px;width:0;background:#e0533a}
+.hero .shade{background:radial-gradient(ellipse at 50% 40%,rgba(0,0,0,0) 30%,rgba(0,0,0,.55) 100%),linear-gradient(180deg,rgba(0,0,0,.35) 0,rgba(0,0,0,0) 30%,rgba(0,0,0,.8) 100%)}
+.ch{font-size:11px;letter-spacing:4px}
+.ch .line{background:#e0533a;width:28px}
+.cap{font-size:clamp(26px,3.2vw,40px);font-weight:300;line-height:1.28;max-width:560px;color:#fff;margin:0 0 30px;transition:opacity .5s}
+.cap.f{opacity:0}
+.hero .btn{padding:11px 22px;font-size:13px;letter-spacing:1px}
+.rv{opacity:0;transform:translateY(28px);transition:.8s}.rv.on{opacity:1;transform:none}
+@media(max-width:760px){nav ul{display:none}section{padding:70px 0}.fallback b{font-size:22px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a href="#top" class="logo">ISQS FRANCE</a>
+<ul id="chs"><li data-i="0" class="on">Accueil</li><li data-i="1">Concevoir</li><li data-i="2">Développer</li><li data-i="3">Publier</li><li data-i="4">Contact</li></ul>
+</div><div id="bar"></div></nav>
+
+<header class="hero" id="top">
+<video autoplay muted loop playsinline preload="auto" poster=""><source src="assets/animation.mp4" type="video/mp4"></video>
+<div class="shade"></div>
+<div class="wrap hc">
+<div class="ch"><span class="line"></span><span id="chn">01 / ACCUEIL</span></div>
+<p id="cap" class="cap">Nous concevons et développons les applications de demain.</p>
+<div class="cta"><a class="btn p" href="#produits">Nos produits</a><a class="btn s" href="#contact">Nous contacter</a></div>
+</div>
+</header>
+
+<section id="expertise"><div class="wrap">
+<div class="eyebrow">Expertise</div>
+<h2>Du besoin à l'application en production</h2>
+<p class="lead">Une équipe qui maîtrise toute la chaîne : conception, développement, mise en ligne et maintenance.</p>
+<div class="grid g3">
+<div class="card rv"><div class="ico">📱</div><h3>Applications mobiles</h3><p>Applications Android et iPhone, pensées pour être simples, rapides et fiables au quotidien.</p></div>
+<div class="card rv"><div class="ico">🖥️</div><h3>Logiciels Windows</h3><p>Logiciels de bureau et outils métier, du prototype à la version distribuée au public.</p></div>
+<div class="card rv"><div class="ico">🌐</div><h3>Services web et API</h3><p>Serveurs, API et sites web hébergés dans le cloud, sécurisés et prêts à monter en charge.</p></div>
+<div class="card rv"><div class="ico">🛡️</div><h3>Protection et confidentialité</h3><p>Une attention particulière portée aux données personnelles et à la sécurité des utilisateurs.</p></div>
+<div class="card rv"><div class="ico">🤖</div><h3>Intelligence artificielle</h3><p>Intégration de l'IA dans nos produits : agents, assistants, génération de contenus et automatisation.</p></div>
+<div class="card rv"><div class="ico">⚙️</div><h3>Outils sur mesure</h3><p>Logiciels d'analyse et d'automatisation développés pour nos propres besoins, puis industrialisés.</p></div>
+</div></div></section>
+
+<section class="alt" id="produits"><div class="wrap">
+<div class="eyebrow">Produits</div>
+<h2>Nos applications</h2>
+<p class="lead">Des produits que nous développons, publions et maintenons nous-mêmes.</p>
+<div class="grid g2">
+<div class="card prod rv"><div>
+<span class="badge g">Protection du regard</span>
+<h3 style="font-size:28px">Sawn</h3>
+<p>Une application qui protège votre regard : elle filtre les contenus pour adultes sur ordinateur et sur téléphone, pour aider chacun à reprendre le contrôle de son temps et de son attention.</p>
+</div><div class="plat">Windows · Android · iPhone (bientôt)<br><a href="https://bouclier-server.onrender.com" style="color:var(--acc);font-weight:600">Découvrir Sawn →</a></div></div>
+<div class="card prod rv"><div>
+<span class="badge">Livres et lecture</span>
+<h3 style="font-size:28px">OhMyBook</h3>
+<p>Une application autour du livre et de la lecture, disponible dans plusieurs langues et pensée pour un public international.</p>
+</div><div class="plat">Application mobile</div></div>
+</div></div></section>
+
+<section id="methode"><div class="wrap">
+<div class="eyebrow">Méthode</div>
+<h2>Une façon de travailler claire</h2>
+<p class="lead">Chaque produit suit les mêmes étapes, du premier croquis à la mise à jour régulière.</p>
+<div class="steps">
+<div class="step rv"><h3>Comprendre</h3><p>Nous partons d'un vrai besoin d'utilisateur et le traduisons en fonctionnalités précises.</p></div>
+<div class="step rv"><h3>Concevoir</h3><p>Maquettes, architecture technique et choix des outils adaptés au projet.</p></div>
+<div class="step rv"><h3>Développer</h3><p>Développement itératif, tests sur de vrais appareils et revues régulières.</p></div>
+<div class="step rv"><h3>Publier et suivre</h3><p>Mise en ligne, suivi de la qualité et améliorations continues.</p></div>
+</div>
+<div class="tech"><span>Android</span><span>iOS</span><span>Windows</span><span>Node.js</span><span>API web</span><span>Cloud</span><span>IA</span></div>
+</div></section>
+
+<section class="alt" id="contact"><div class="wrap">
+<div class="eyebrow">Contact</div>
+<h2>Parlons de votre projet</h2>
+<p class="lead">Une question, une idée, un partenariat ? Écrivez-nous, nous répondons rapidement.</p>
+<div class="contact">
+<div class="box"><h3>Écrivez-nous</h3><p>Pour toute demande :</p><a class="m" href="mailto:contact@isqsfrance.fr">contact@isqsfrance.fr</a></div>
+<div class="box"><h3>ISQS France SAS</h3><p>260 rue Gabriel Péri</p><p>94230 Cachan, France</p><p>Président : Hamid Chehlafi</p></div>
+</div></div></section>
+
+<footer><div class="wrap"><span>© 2026 ISQS France SAS – Tous droits réservés</span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="support.html">Support</a></span></div></footer>
+<script>
+window.addEventListener('scroll',function(){document.querySelector('nav').classList.toggle('sc',scrollY>window.innerHeight-90)});
+
+var CH=[["01 / ACCUEIL","Nous concevons et développons les applications de demain."],["02 / CONCEVOIR","Nous partons d'un vrai besoin et le transformons en une interface claire."],["03 / DÉVELOPPER","Le code prend forme : chaque couche s'assemble pour devenir une application."],["04 / PUBLIER","Mise en ligne, suivi de la qualité et mises à jour régulières."],["05 / CONTACT","Un projet, une idée ? Écrivez-nous : contact@isqsfrance.fr"]];
+var cur=0,tm,cap=document.getElementById('cap'),chn=document.getElementById('chn'),lis=document.querySelectorAll('#chs li'),vid=document.querySelector('.hero video');
+function go(i){cur=i;cap.classList.add('f');setTimeout(function(){cap.textContent=CH[i][1];chn.textContent=CH[i][0];cap.classList.remove('f')},350);lis.forEach(function(l,k){l.classList.toggle('on',k==i)});clearInterval(tm);tm=setInterval(function(){go((cur+1)%5)},2400)}
+lis.forEach(function(l){l.onclick=function(){var i=+l.dataset.i;if(i==4)location.hash='#contact';else{go(i);vid.currentTime=i*2}}});
+tm=setInterval(function(){go((cur+1)%5)},2400);
+vid.addEventListener('timeupdate',function(){document.getElementById('bar').style.width=(vid.currentTime/(vid.duration||10)*100)+'%'});
+var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
+</body></html>
